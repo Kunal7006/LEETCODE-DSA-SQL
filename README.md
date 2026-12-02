@@ -140,6 +140,7 @@ Leetcode solutions
 | [1882-process-tasks-using-servers](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -329,6 +330,7 @@ Leetcode solutions
 | [1710-maximum-units-on-a-truck](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1710-maximum-units-on-a-truck) |
 | [1927-sum-game](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1927-sum-game) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -937,6 +939,7 @@ Leetcode solutions
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1631-path-with-minimum-effort](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1631-path-with-minimum-effort) |
 | [1882-process-tasks-using-servers](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1882-process-tasks-using-servers) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/3947-maximum-number-of-items-from-sale-ii) |
