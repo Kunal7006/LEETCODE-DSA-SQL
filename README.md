@@ -16,6 +16,7 @@ Leetcode solutions
 | [0836-rectangle-overlap](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1201-ugly-number-iii) |
+| [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
