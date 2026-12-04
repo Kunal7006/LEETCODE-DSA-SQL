@@ -72,6 +72,7 @@ Leetcode solutions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0179-largest-number](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0179-largest-number) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0200-number-of-islands) |
@@ -274,6 +275,7 @@ Leetcode solutions
 | [0115-distinct-subsequences](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0131-palindrome-partitioning) |
+| [0179-largest-number](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0179-largest-number) |
 | [0301-remove-invalid-parentheses](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0301-remove-invalid-parentheses) |
 | [0383-ransom-note](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0387-first-unique-character-in-a-string) |
@@ -320,6 +322,7 @@ Leetcode solutions
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0179-largest-number](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0179-largest-number) |
 | [0402-remove-k-digits](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0409-longest-palindrome) |
 | [0410-split-array-largest-sum](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0410-split-array-largest-sum) |
@@ -526,6 +529,7 @@ Leetcode solutions
 | [0018-4sum](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0018-4sum) |
 | [0056-merge-intervals](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0075-sort-colors) |
+| [0179-largest-number](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0347-top-k-frequent-elements) |
