@@ -9,6 +9,7 @@ Leetcode solutions
 | [0062-unique-paths](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0509-fibonacci-number) |
@@ -1242,4 +1243,8 @@ Leetcode solutions
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
