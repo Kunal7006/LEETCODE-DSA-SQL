@@ -246,6 +246,7 @@ Leetcode solutions
 | [0209-minimum-size-subarray-sum](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0300-longest-increasing-subsequence) |
 | [0327-count-of-range-sum](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0327-count-of-range-sum) |
@@ -1256,4 +1257,8 @@ Leetcode solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kunal7006/LEETCODE-DSA-SQL/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
